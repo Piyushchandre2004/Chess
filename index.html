@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChessBoard</title>
+    <style>
+        html{
+            align-items: center;
+        }
+        body {
+            display: flex;                 /* make body a flex container */
+            justify-content: center;       /* center horizontally */
+            align-items: center;           /* center vertically */
+             min-height: 100vh;             
+            margin: 0;     
+            background:  linear-gradient(to right , blueviolet, rgb(156, 10, 141));              /* remove default margin */
+             
+        }   
+        
+
+        .board{
+            /* border: 2px solid white; */
+            width: 90vmin;  
+            height: 90vmin;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            /* box-sizing: border-box; */
+        }
+        .top-left{
+            background-color: blue;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(4, 1fr);
+        }
+        .top-right{
+            background-color: green;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(4, 1fr);
+        }
+        .bottom-left{
+            background-color: red;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(4, 1fr);
+        }
+        .bottom-right{
+            background-color: yellow;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(4, 1fr);
+        }
+        div img{
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        header{
+            width: 90vmin;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 10px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- <header>
+        Piyush's Chess Board
+    </header> -->
+    <div class="main">
+        <div class="board">
+        <div class="top-left">
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_rlt45.svg.png"></div>
+            <div><img src="Chess_nlt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_blt45.svg.png"></div>
+            <div><img src="Chess_klt45.svg.png"></div>
+            <div><img src="Chess_plt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_plt45.svg.png"></div>
+            <div><img src="Chess_plt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_plt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+        </div>
+        <div class="top-right">
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_qlt45.svg.png"></div>
+            <div><img src="Chess_blt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_nlt45.svg.png"></div>
+            <div><img src="Chess_rlt45.svg.png"></div>
+            <div><img src="Chess_plt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_plt45.svg.png"></div>
+            <div><img src="Chess_plt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_plt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+        </div>
+        <div class="bottom-left">
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_pdt45.svg.png"></div>
+            <div><img src="Chess_pdt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_pdt45.svg.png"></div>
+            <div><img src="Chess_pdt45.svg.png"></div>
+            <div><img src="Chess_rdt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_ndt45.svg.png"></div>
+            <div><img src="Chess_bdt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_qdt45.svg.png"></div>
+        </div>
+        <div class="bottom-right">
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div></div>
+            <div style="background-color: rgb(22, 2, 100);"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_pdt45.svg.png"></div>
+            <div><img src="Chess_pdt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_pdt45.svg.png"></div>
+            <div><img src="Chess_pdt45.svg.png"></div>
+            <div><img src="Chess_kdt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_bdt45.svg.png"></div>
+            <div><img src="Chess_ndt45.svg.png"></div>
+            <div style="background-color: rgb(22, 2, 100);"><img src="Chess_rdt45.svg.png"></div>
+        </div>
+    </div>
+    </div>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const board = document.querySelector(".board");
+  const main = document.querySelector(".main") || document.body;
+
+  // --- Create a wrapper to align boxes + board horizontally ---
+  const layout = document.createElement("div");
+  layout.style.display = "flex";
+  layout.style.alignItems = "center";
+  layout.style.justifyContent = "center";
+  layout.style.gap = "20px";
+
+  // --- Build capture boxes ---
+  const blackBox = document.createElement("div");
+  blackBox.id = "black-captures";
+  Object.assign(blackBox.style, {
+    border: "2px dashed white",
+    minHeight: "90vmin",
+    width: "120px",
+    display: "flex",
+    flexDirection: "column",
+    flexWrap: "wrap",
+    alignContent: "center",
+    gap: "5px",
+    padding: "10px",
+    color: "white",
+    textAlign: "center"
+  });
+  blackBox.innerHTML = '<h3 style="margin-bottom:10px;">Black<br>Captured</h3>';
+
+  const whiteBox = document.createElement("div");
+  whiteBox.id = "white-captures";
+  Object.assign(whiteBox.style, {
+    border: "2px dashed white",
+    minHeight: "90vmin",
+    width: "120px",
+    display: "flex",
+    flexDirection: "column",
+    flexWrap: "wrap",
+    alignContent: "center",
+    gap: "5px",
+    padding: "10px",
+    color: "white",
+    textAlign: "center"
+  });
+  whiteBox.innerHTML = '<h3 style="margin-bottom:10px;">White<br>Captured</h3>';
+
+  // --- Move board into layout ---
+  main.removeChild(board);
+  layout.appendChild(blackBox);
+  layout.appendChild(board);
+  layout.appendChild(whiteBox);
+  main.appendChild(layout);
+
+  // --- Make all current board images draggable ---
+  board.querySelectorAll("img").forEach(img => (img.draggable = true));
+
+  let draggedPiece = null;
+  let sourceSquare = null;
+
+  const squareSelector =
+    ".top-left > div, .top-right > div, .bottom-left > div, .bottom-right > div";
+
+  function getTargetSquare(el) {
+    return el.closest(squareSelector);
+  }
+
+  function pieceColor(img) {
+    return /dt/i.test(img.src) ? "black" : "white";
+  }
+
+  board.addEventListener("dragstart", (e) => {
+    if (e.target.tagName === "IMG") {
+      draggedPiece = e.target;
+      sourceSquare = draggedPiece.parentElement;
+      setTimeout(() => (draggedPiece.style.visibility = "hidden"), 0);
+    }
+  });
+
+  board.addEventListener("dragend", () => {
+    if (draggedPiece) {
+      draggedPiece.style.visibility = "visible";
+      draggedPiece = null;
+      sourceSquare = null;
+    }
+  });
+
+  board.addEventListener("dragover", (e) => {
+    if (getTargetSquare(e.target)) {
+      e.preventDefault();
+    }
+  });
+
+  board.addEventListener("drop", (e) => {
+    e.preventDefault();
+    if (!draggedPiece) return;
+
+    const targetSquare = getTargetSquare(e.target);
+    if (!targetSquare) return;
+
+    // Capture logic
+    const occupying = targetSquare.querySelector("img");
+    if (occupying) {
+      const box = pieceColor(occupying) === "black" ? blackBox : whiteBox;
+      occupying.draggable = false;
+      occupying.style.width = "40px";
+      occupying.style.height = "40px";
+      occupying.style.objectFit = "contain";
+      occupying.style.cursor = "default";
+      box.appendChild(occupying);
+    }
+
+    // Place dragged piece
+    targetSquare.innerHTML = "";
+    targetSquare.appendChild(draggedPiece);
+    draggedPiece.style.visibility = "visible";
+    draggedPiece.style.width = "100%";
+    draggedPiece.style.height = "100%";
+    draggedPiece.style.objectFit = "contain";
+    draggedPiece.draggable = true;
+  });
+});
+</script>
+
+
+
+</body>
+</html>
